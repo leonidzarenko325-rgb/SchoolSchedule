@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SchoolSchedule/SchoolSchedule.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
